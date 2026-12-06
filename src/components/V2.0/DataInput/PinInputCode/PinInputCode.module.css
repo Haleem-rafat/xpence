@@ -1,0 +1,30 @@
+.group {
+  @apply m-1;
+}
+.group .pin-input {
+  @apply cursor-default;
+  @apply rounded-[4px] border-[1px] border-soft-white hover:border-primary-purple;
+  @apply transition-colors duration-300;
+  @apply bg-secondary-space-blue text-center text-soft-white;
+
+  --width: 55px;
+  font-size: 1.5rem;
+
+  width: var(--width);
+  height: calc(var(--width) + 5px);
+  max-width: 55px;
+  max-height: 60px;
+}
+
+@media not all and (min-width: 640px) {
+  .group .pin-input {
+    --width: 11vw;
+  }
+}
+
+@media (min-width: 760px) and (max-width: 900px) {
+  .group .pin-input {
+    font-size: 0.8rem;
+    --width: 5.5vw;
+  }
+}

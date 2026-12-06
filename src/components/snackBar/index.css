@@ -1,0 +1,12 @@
+.Toastify__close-button > svg {
+    @apply text-soft-white hover:text-soft-white  fill-white mt-2.5 mx-4 !important
+}
+.Toastify__close-button--light {
+    @apply text-soft-white fill-soft-white opacity-100 !important;
+}
+.Toastify__toast-body > div:last-child {
+    @apply font-medium w-max !important
+}
+.Toastify__toast {
+    @apply w-max py-4 px-6 shadow-none h-[59px] rounded-lg text-white !important
+}

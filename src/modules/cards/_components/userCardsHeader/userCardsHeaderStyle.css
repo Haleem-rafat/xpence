@@ -1,0 +1,93 @@
+@keyframes fade-in-small_card {
+  from {
+    height: 157px;
+    opacity: 0.1;
+    visibility: 0;
+  }
+
+  10% {
+    opacity: 0.3;
+  }
+
+  30% {
+    opacity: 0.7;
+  }
+
+  40% {
+    opacity: 1;
+  }
+
+  to {
+    visibility: visible;
+    height: 170px;
+  }
+}
+
+.transition-in-small_card {
+  animation: fade-in-small_card 150ms ease-in-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    height: 560px;
+    opacity: 0;
+    visibility: 0;
+  }
+
+  to {
+    visibility: visible;
+    height: 560px;
+  }
+}
+
+@media (max-width: 768px) {
+  @keyframes fade-in {
+    from {
+      height: 800px;
+      opacity: 0;
+      visibility: 0;
+    }
+  
+    to {
+      visibility: visible;
+      height: 800px;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  @keyframes fade-in {
+    from {
+      height: 850px;
+      opacity: 0;
+      visibility: 0;
+    }
+  
+    to {
+      visibility: visible;
+      height: 850px;
+    }
+  }
+}
+
+.transition-in {
+  animation: fade-in 350ms ease-in-out forwards;
+}
+
+
+@keyframes fade-out {
+  from {
+    height: 157px;
+  }
+
+  to {
+    opacity: 0;
+    visibility: 0;
+    visibility: hidden;
+    height: 157px;
+  }
+}
+
+.transition-out {
+  animation: fade-out 0ms ease-in-out forwards;
+}

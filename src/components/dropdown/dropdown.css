@@ -1,0 +1,14 @@
+li:hover option {
+  @apply bg-primary-purple text-soft-white !important;
+}
+
+li.active option {
+  @apply bg-primary-purple-hover text-soft-white !important;
+}
+
+li:active {
+  background: #fbfcfc;
+}
+.dropdown-input input:hover + div svg {
+  @apply bg-primary-purple text-soft-white !important;
+}

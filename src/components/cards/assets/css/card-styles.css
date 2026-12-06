@@ -1,0 +1,34 @@
+.card-container {
+  display: grid !important;
+  grid-template-areas:
+    'title'
+    'content'
+    'footer';
+  grid-template-rows: 50px minmax(140px, 1fr) 30px;
+}
+
+.card-title {
+  grid-template: 'title';
+}
+
+.card-content {
+  grid-template: 'content';
+}
+
+.card-footer {
+  grid-template: 'footer';
+}
+
+.frozen-bg,
+.frozen-bg-virtual {
+  background-position: center center;
+  background-repeat: repeat-x;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+.frozen-bg {
+  background-image: url('/public/assets/pngs/physical-freeze.png');
+}
+.frozen-bg-virtual {
+  background-image: url('/public/assets/pngs/virtual-freeze.png');
+}

@@ -1,0 +1,25 @@
+.basic-tab-item[data-state='active'] {
+  @apply border-b-2 border-primary-purple text-primary-purple !important;
+}
+
+.basic-tab-item:hover {
+  @apply text-secondary-dark-blue !important;
+}
+
+.basic-tab-item:disabled {
+  @apply border-b-2 border-gray-dark text-gray-dark !important;
+}
+
+.filled-tab-item[data-state='active'] {
+  @apply bg-primary-purple text-soft-white !important;
+}
+
+.filled-tab-item[data-state='active'] div > svg,
+.filled-tab-item:hover:not(:disabled) div > svg,
+.filled-tab-item:disabled div > svg:first-child {
+  @apply text-soft-white !important;
+}
+
+/* .filled-tab-item:disabled div > svg {
+  @apply;
+} */

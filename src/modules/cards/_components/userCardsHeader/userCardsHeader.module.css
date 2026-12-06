@@ -1,0 +1,33 @@
+.header_container {
+  display: grid;
+  grid-template-columns: min-content 1fr;
+  grid-template-areas:
+    'slider info'
+    'counter .'
+    'active-card-state .';
+    
+}
+@media (max-width: 768px) {
+  .header_container {
+    justify-content: center;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'slider'
+      'counter'
+      'info'
+      'active-card-state';
+      
+  }
+}
+.slider_container {
+  grid-area: slider;
+}
+.info_container {
+  grid-area: info;
+}
+.counter_container {
+  grid-area: counter;
+}
+.active-card-state_container {
+  grid-area: active-card-state;
+}

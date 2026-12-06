@@ -1,0 +1,26 @@
+export enum ROUTES {
+  // login
+  LOGIN = '/login',
+  LOGIN_MAIN = '/login/',
+  LOGIN_MAIL = '/login/email',
+  LOGIN_CONFIRM = '/login/confirm',
+  LOGIN_MOBILE = '/login/mobile',
+  LOGIN_CODE = '/login/code',
+  LOGIN_COUNTRIES = '/login/countries',
+  LOGIN_UNAUTHORIZED = '/login/unauthorized',
+  //
+  BASE = '/',
+  ACCOUNT = '/account',
+  CARDS = '/cards',
+  EXPENCES = '/expences',
+  EXPENCESMISSINGINFO = '/expencesMissingInfo',
+  MYCARD = '/myCard/:id',
+  CARD_DETAILS = '/cards/:id',
+  MOREINFO = '/moreInfo',
+  HELP = '/help',
+  FAQ = '/faq',
+  CONTACTS = '/contacts',
+  ITEMS = '/items',
+  TEAMS = '/teams',
+  INVOICES = '/invoices',
+}

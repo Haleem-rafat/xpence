@@ -1,0 +1,6 @@
+.container {
+  background: url('./assets/backgrounds/info-card-bg.svg') no-repeat;
+  height: 9.25rem;
+  background-position: center;
+  background-size: cover;
+}

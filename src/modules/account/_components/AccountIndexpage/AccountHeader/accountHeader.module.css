@@ -1,0 +1,40 @@
+.transition-in {
+  animation: fade-in 250ms ease-in-out forwards;
+}
+
+.transition-out {
+  animation: fade-out 250ms ease-in-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    height: 355px;
+    opacity: 0;
+    visibility: 0;
+  }
+  30%{
+    opacity: 0.5
+  }
+  50%{
+    opacity: 0.8
+  }
+  to {
+    visibility: visible;
+    height: 355px;
+  }
+}
+
+@keyframes fade-out {
+  from {
+    height: 50px;
+  }
+  10% {
+    opacity: 0.04;
+  }
+  to {
+    opacity: 0;
+    visibility: 0;
+    visibility: hidden;
+    height: 50px;
+  }
+}

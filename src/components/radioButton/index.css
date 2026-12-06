@@ -1,0 +1,4 @@
+button[data-state='unchecked']:not(button[disabled]):hover{
+    @apply bg-primary-purple border-2 border-white;
+  }
+
